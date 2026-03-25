@@ -1,0 +1,46 @@
+{
+  "accuracy": 0.9296875,
+  "class_names": [
+    "Cavus Foot",
+    "Flat Foot",
+    "Normal"
+  ],
+  "label_dist": {
+    "Flat Foot": 817,
+    "Cavus Foot": 245,
+    "Normal": 218
+  },
+  "report": {
+    "Cavus Foot": {
+      "precision": 0.8333333333333334,
+      "recall": 0.9183673469387755,
+      "f1-score": 0.8737864077669902,
+      "support": 49.0
+    },
+    "Flat Foot": {
+      "precision": 0.9759036144578314,
+      "recall": 0.9938650306748467,
+      "f1-score": 0.9848024316109423,
+      "support": 163.0
+    },
+    "Normal": {
+      "precision": 0.8611111111111112,
+      "recall": 0.7045454545454546,
+      "f1-score": 0.775,
+      "support": 44.0
+    },
+    "accuracy": 0.9296875,
+    "macro avg": {
+      "precision": 0.8901160196340919,
+      "recall": 0.8722592773863589,
+      "f1-score": 0.8778629464593108,
+      "support": 256.0
+    },
+    "weighted avg": {
+      "precision": 0.9288848100736279,
+      "recall": 0.9296875,
+      "f1-score": 0.9274934778639301,
+      "support": 256.0
+    }
+  }
+}
